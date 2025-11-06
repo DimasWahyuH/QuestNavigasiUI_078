@@ -9,6 +9,8 @@ import androidx.compose.ui.Modifier
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.NavHostController
+import com.example.questnavigasiui_078.view.FormIsian
+import com.example.questnavigasiui_078.view.TampilData
 
 enum class Navigasi {
     Formulir,
